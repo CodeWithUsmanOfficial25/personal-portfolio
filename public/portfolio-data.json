@@ -1,0 +1,102 @@
+﻿{
+  "skills": [
+    {
+      "title": "Frontend Development",
+      "icon": "Code2",
+      "items": ["HTML5", "CSS3", "JavaScript ES6+", "React.js", "Responsive Design"]
+    },
+    {
+      "title": "Backend Development",
+      "icon": "Terminal",
+      "items": ["Node.js", "Express.js", "REST APIs", "JWT Authentication"]
+    },
+    {
+      "title": "Databases",
+      "icon": "Layers",
+      "items": ["MongoDB", "MySQL"]
+    },
+    {
+      "title": "Tools & Workflow",
+      "icon": "Globe",
+      "items": ["Git", "GitHub", "Postman", "npm", "VS Code"]
+    }
+  ],
+  "services": [
+    {
+      "number": "01",
+      "title": "Frontend Development",
+      "description": "Responsive websites and interactive interfaces built with HTML, CSS and JavaScript."
+    },
+    {
+      "number": "02",
+      "title": "React.js Development",
+      "description": "Modern React interfaces with reusable components and clean application structure."
+    },
+    {
+      "number": "03",
+      "title": "Full-Stack Development",
+      "description": "Frontend and backend integration for complete web application experiences."
+    },
+    {
+      "number": "04",
+      "title": "Backend Development",
+      "description": "REST APIs, server-side logic, authentication and database integration."
+    },
+    {
+      "number": "05",
+      "title": "API Development",
+      "description": "API endpoints, CRUD operations, request validation and API integration."
+    }
+  ],
+  "projects": [
+    {
+      "folder": "01-Subscription-Guardian",
+      "title": "Subscription Guardian",
+      "type": "SUBSCRIPTION MANAGEMENT",
+      "description": "Track recurring subscriptions, monitor billing dates and understand spending through an organized dashboard.",
+      "tags": ["JavaScript", "CSS", "LocalStorage"]
+    },
+    {
+      "folder": "02-BillWise",
+      "title": "BillWise",
+      "type": "FINANCIAL MANAGEMENT",
+      "description": "A financial and bill management interface focused on organizing expenses and presenting useful financial insights.",
+      "tags": ["JavaScript", "HTML", "CSS"]
+    },
+    {
+      "folder": "03-EcoTrack",
+      "title": "EcoTrack",
+      "type": "SUSTAINABILITY",
+      "description": "An interactive sustainability experience designed to make environmental information more engaging.",
+      "tags": ["JavaScript", "CSS", "UI Design"]
+    },
+    {
+      "folder": "04-Smart-Pantry-Manager",
+      "title": "Smart Pantry Manager",
+      "type": "PRODUCTIVITY",
+      "description": "A digital pantry management experience for organizing household inventory and everyday essentials.",
+      "tags": ["JavaScript", "HTML", "CSS"]
+    },
+    {
+      "folder": "05-Document-Expiry-Radar",
+      "title": "Document Expiry Radar",
+      "type": "DOCUMENT MANAGEMENT",
+      "description": "A document organization interface centered around expiry tracking and clear status visibility.",
+      "tags": ["JavaScript", "CSS", "Date Handling"]
+    },
+    {
+      "folder": "06-Time-Intelligence-System",
+      "title": "Time Intelligence System",
+      "type": "TIME MANAGEMENT",
+      "description": "A personal time-management workspace with daily planning, task timelines and productivity insights.",
+      "tags": ["JavaScript", "HTML", "CSS"]
+    },
+    {
+      "folder": "07-Personal-Security-Auditor",
+      "title": "Personal Security Auditor",
+      "type": "PERSONAL SECURITY",
+      "description": "A security-focused tool for reviewing personal digital safety practices and identifying improvement areas.",
+      "tags": ["JavaScript", "HTML", "CSS"]
+    }
+  ]
+}
