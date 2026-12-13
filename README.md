@@ -1,37 +1,39 @@
-# Personal Portfolio Website
+# Usman Elahi — Portfolio
 
-Welcome to my personal portfolio website.
+A responsive React + Vite portfolio with Framer Motion animations.
 
-## About Me
+## Features
+- Responsive hero, navigation and content sections
+- Ambient animated background shapes and particles (no photo background behind the hero)
+- Mouse-following parallax, card tilt and hover effects
+- Scroll progress indicator and animated technology marquee
+- Projects loaded from the public GitHub repository API, with local JSON fallback
+- Resume download and email contact links
+- Reduced-motion and touch-device handling
 
-Hi, I'm **Ch Usman Elahi**, a BS Computer Science student and aspiring Full-Stack Developer. I am currently developing my skills in frontend development, backend development, databases, DevOps, and modern web technologies.
+## Requirements
+- Node.js 20.19+ or 22.12+ recommended
+- npm
 
-## Technologies
+## Local development
+```bash
+npm install
+npm run dev
+```
 
-- HTML5
-- CSS3
-- Responsive Web Design
-- Git & GitHub
+## Production build
+```bash
+npm run build
+npm run preview
+```
 
-## Services
+## Vercel
+Import the GitHub repository into Vercel. Framework: Vite. Build command: `npm run build`. Output directory: `dist`. No backend, database, serverless function, environment variable or secret key is required for the current feature set.
 
-- Web Development
-- Backend & API Development
-- Graphic & Canva Design
-- Video Editing
-- MS Office & Digital Documentation
-
-## Contact
-
-- **Email:** usmanaisolutions1234@gmail.com
-- **Location:** Sargodha, Punjab, Pakistan
-- **GitHub:** https://github.com/CodeWithUsmanOfficial25
-- **LinkedIn:** https://linkedin.com/in/ch-usman-elahi-63a66a372
-
-## Project
-
-This repository contains the source code for my personal portfolio website.
-
----
-
-© 2026 Ch Usman Elahi. All Rights Reserved.
+## Public assets
+Keep these files in `public/`:
+- `profile-professional.png`
+- `hero-visual.png` (used only as the small Creative Developer card image, not as the page background)
+- `resume.pdf`
+- `favicon.svg`
+- `portfolio-data.json`
