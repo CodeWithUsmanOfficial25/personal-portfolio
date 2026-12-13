@@ -1,102 +1,200 @@
 ﻿{
-  "skills": [
-    {
-      "title": "Frontend Development",
-      "icon": "Code2",
-      "items": ["HTML5", "CSS3", "JavaScript ES6+", "React.js", "Responsive Design"]
-    },
-    {
-      "title": "Backend Development",
-      "icon": "Terminal",
-      "items": ["Node.js", "Express.js", "REST APIs", "JWT Authentication"]
-    },
-    {
-      "title": "Databases",
-      "icon": "Layers",
-      "items": ["MongoDB", "MySQL"]
-    },
-    {
-      "title": "Tools & Workflow",
-      "icon": "Globe",
-      "items": ["Git", "GitHub", "Postman", "npm", "VS Code"]
-    }
-  ],
-  "services": [
-    {
-      "number": "01",
-      "title": "Frontend Development",
-      "description": "Responsive websites and interactive interfaces built with HTML, CSS and JavaScript."
-    },
-    {
-      "number": "02",
-      "title": "React.js Development",
-      "description": "Modern React interfaces with reusable components and clean application structure."
-    },
-    {
-      "number": "03",
-      "title": "Full-Stack Development",
-      "description": "Frontend and backend integration for complete web application experiences."
-    },
-    {
-      "number": "04",
-      "title": "Backend Development",
-      "description": "REST APIs, server-side logic, authentication and database integration."
-    },
-    {
-      "number": "05",
-      "title": "API Development",
-      "description": "API endpoints, CRUD operations, request validation and API integration."
-    }
-  ],
-  "projects": [
-    {
-      "folder": "01-Subscription-Guardian",
-      "title": "Subscription Guardian",
-      "type": "SUBSCRIPTION MANAGEMENT",
-      "description": "Track recurring subscriptions, monitor billing dates and understand spending through an organized dashboard.",
-      "tags": ["JavaScript", "CSS", "LocalStorage"]
-    },
-    {
-      "folder": "02-BillWise",
-      "title": "BillWise",
-      "type": "FINANCIAL MANAGEMENT",
-      "description": "A financial and bill management interface focused on organizing expenses and presenting useful financial insights.",
-      "tags": ["JavaScript", "HTML", "CSS"]
-    },
-    {
-      "folder": "03-EcoTrack",
-      "title": "EcoTrack",
-      "type": "SUSTAINABILITY",
-      "description": "An interactive sustainability experience designed to make environmental information more engaging.",
-      "tags": ["JavaScript", "CSS", "UI Design"]
-    },
-    {
-      "folder": "04-Smart-Pantry-Manager",
-      "title": "Smart Pantry Manager",
-      "type": "PRODUCTIVITY",
-      "description": "A digital pantry management experience for organizing household inventory and everyday essentials.",
-      "tags": ["JavaScript", "HTML", "CSS"]
-    },
-    {
-      "folder": "05-Document-Expiry-Radar",
-      "title": "Document Expiry Radar",
-      "type": "DOCUMENT MANAGEMENT",
-      "description": "A document organization interface centered around expiry tracking and clear status visibility.",
-      "tags": ["JavaScript", "CSS", "Date Handling"]
-    },
-    {
-      "folder": "06-Time-Intelligence-System",
-      "title": "Time Intelligence System",
-      "type": "TIME MANAGEMENT",
-      "description": "A personal time-management workspace with daily planning, task timelines and productivity insights.",
-      "tags": ["JavaScript", "HTML", "CSS"]
-    },
-    {
-      "folder": "07-Personal-Security-Auditor",
-      "title": "Personal Security Auditor",
-      "type": "PERSONAL SECURITY",
-      "description": "A security-focused tool for reviewing personal digital safety practices and identifying improvement areas.",
-      "tags": ["JavaScript", "HTML", "CSS"]
-    }
-  ]
+    "skills":  [
+                   {
+                       "title":  "Frontend Development",
+                       "icon":  "Code2",
+                       "items":  [
+                                     "HTML5",
+                                     "CSS3",
+                                     "JavaScript",
+                                     "React.js",
+                                     "Tailwind CSS",
+                                     "Bootstrap",
+                                     "Responsive Design"
+                                 ]
+                   },
+                   {
+                       "title":  "Backend Development",
+                       "icon":  "Terminal",
+                       "items":  [
+                                     "Node.js",
+                                     "Express.js",
+                                     "REST APIs",
+                                     "MongoDB",
+                                     "MySQL",
+                                     "JWT Authentication",
+                                     "CRUD Operations"
+                                 ]
+                   },
+                   {
+                       "title":  "Full Stack \u0026 MERN",
+                       "icon":  "Layers",
+                       "items":  [
+                                     "MERN Stack",
+                                     "Full Stack Applications",
+                                     "Frontend-Backend Integration",
+                                     "API Development",
+                                     "Database Integration"
+                                 ]
+                   },
+                   {
+                       "title":  "SaaS Development",
+                       "icon":  "Globe",
+                       "items":  [
+                                     "SaaS Applications",
+                                     "Dashboard Systems",
+                                     "Subscription Management",
+                                     "Business Applications",
+                                     "Product Development"
+                                 ]
+                   },
+                   {
+                       "title":  "DevOps \u0026 Cloud",
+                       "icon":  "Terminal",
+                       "items":  [
+                                     "Linux Fundamentals",
+                                     "Networking Fundamentals",
+                                     "Git \u0026 GitHub",
+                                     "CI/CD Fundamentals",
+                                     "Cloud Computing",
+                                     "Deployment \u0026 Hosting"
+                                 ]
+                   },
+                   {
+                       "title":  "AI Engineering",
+                       "icon":  "Code2",
+                       "items":  [
+                                     "AI Automation",
+                                     "AI Agents",
+                                     "Agentic AI Fundamentals",
+                                     "AI Integration",
+                                     "Workflow Automation"
+                                 ]
+                   },
+                   {
+                       "title":  "Tools \u0026 Workflow",
+                       "icon":  "Layers",
+                       "items":  [
+                                     "VS Code",
+                                     "Postman",
+                                     "Git",
+                                     "GitHub",
+                                     "Vercel",
+                                     "Figma (Learning)"
+                                 ]
+                   }
+               ],
+    "services":  [
+                     {
+                         "number":  "01",
+                         "title":  "Frontend Development",
+                         "description":  "Responsive and interactive web interfaces using modern HTML, CSS, JavaScript and React."
+                     },
+                     {
+                         "number":  "02",
+                         "title":  "Full Stack Development",
+                         "description":  "Modern web applications connecting frontend interfaces with backend APIs and databases."
+                     },
+                     {
+                         "number":  "03",
+                         "title":  "SaaS Dashboard Development",
+                         "description":  "Functional dashboard interfaces and business-focused web application experiences."
+                     },
+                     {
+                         "number":  "04",
+                         "title":  "Backend \u0026 API Integration",
+                         "description":  "REST API development, database integration and authentication workflows."
+                     },
+                     {
+                         "number":  "05",
+                         "title":  "Website Development",
+                         "description":  "Professional, responsive websites for personal brands, startups and businesses."
+                     }
+                 ],
+    "projects":  [
+                     {
+                         "folder":  "01-Subscription-Guardian",
+                         "title":  "Subscription Guardian",
+                         "type":  "JAVASCRIPT PROJECT",
+                         "description":  "Track subscriptions, renewal dates and recurring expenses in one organized dashboard.",
+                         "tags":  [
+                                      "JavaScript",
+                                      "HTML",
+                                      "CSS",
+                                      "LocalStorage"
+                                  ]
+                     },
+                     {
+                         "folder":  "02-BillWise",
+                         "title":  "BillWise",
+                         "type":  "JAVASCRIPT PROJECT",
+                         "description":  "A bill and expense management interface designed to organize payments and financial activity.",
+                         "tags":  [
+                                      "JavaScript",
+                                      "HTML",
+                                      "CSS",
+                                      "Responsive UI"
+                                  ]
+                     },
+                     {
+                         "folder":  "03-EcoTrack",
+                         "title":  "EcoTrack",
+                         "type":  "JAVASCRIPT PROJECT",
+                         "description":  "Track environmental impact across carbon, energy, water and waste with interactive insights.",
+                         "tags":  [
+                                      "JavaScript",
+                                      "HTML",
+                                      "CSS",
+                                      "Data Visualization"
+                                  ]
+                     },
+                     {
+                         "folder":  "04-Smart-Pantry-Manager",
+                         "title":  "Smart Pantry Manager",
+                         "type":  "JAVASCRIPT PROJECT",
+                         "description":  "Manage pantry inventory, food items and expiry information through a visual workspace.",
+                         "tags":  [
+                                      "JavaScript",
+                                      "HTML",
+                                      "CSS",
+                                      "Inventory"
+                                  ]
+                     },
+                     {
+                         "folder":  "05-Document-Expiry-Radar",
+                         "title":  "Document Expiry Radar",
+                         "type":  "JAVASCRIPT PROJECT",
+                         "description":  "Organize important documents and monitor expiry dates with clear status indicators.",
+                         "tags":  [
+                                      "JavaScript",
+                                      "HTML",
+                                      "CSS",
+                                      "Date Tracking"
+                                  ]
+                     },
+                     {
+                         "folder":  "06-Time-Intelligence-System",
+                         "title":  "Time Intelligence System",
+                         "type":  "JAVASCRIPT PROJECT",
+                         "description":  "A personal time-management workspace with planning, task timelines and productivity insights.",
+                         "tags":  [
+                                      "JavaScript",
+                                      "HTML",
+                                      "CSS",
+                                      "Time Management"
+                                  ]
+                     },
+                     {
+                         "folder":  "07-Personal-Security-Auditor",
+                         "title":  "Personal Security Auditor",
+                         "type":  "JAVASCRIPT PROJECT",
+                         "description":  "A personal security review workspace for checking digital safety habits and account practices.",
+                         "tags":  [
+                                      "JavaScript",
+                                      "HTML",
+                                      "CSS",
+                                      "Security Awareness"
+                                  ]
+                     }
+                 ]
 }

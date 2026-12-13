@@ -1,6 +1,7 @@
 ﻿import { motion } from 'framer-motion'
 import { ArrowUpRight, ArrowDown, Code2, Layers, Terminal, Globe, Mail, ExternalLink } from 'lucide-react'
 import Navbar from './components/Navbar'
+import Cursor from './components/Cursor'
 import Hero from './sections/Hero'
 import { usePortfolioData } from './hooks/usePortfolioData'
 
@@ -43,42 +44,51 @@ function About() {
         />
         <div className="about-grid">
           <Reveal className="about-copy">
-            <span className="about-intro">HELLO, I'M USMAN ELahi.</span>
+            <span className="small-red-label">HELLO, I'M USMAN ELAHI.</span>
             <p className="about-lead">
-              I'm a Computer Science student and aspiring Frontend Developer
-              who enjoys turning ideas into useful digital experiences.
+              I'm a Computer Science student aspiring to become a
+              DevOps & Cloud + AI Engineer, with a strong interest
+              in Full Stack Development and SaaS engineering.
             </p>
             <p>
-              My journey started with HTML, CSS and JavaScript. I'm now
-              focused on React.js, frontend engineering and building
-              real-world projects that solve practical problems.
+              I build modern web applications using JavaScript,
+              React.js, Node.js and other web technologies.
+              I enjoy turning practical problems into useful
+              digital products.
             </p>
             <p>
-              My backend internship also gave me experience with APIs,
-              databases and authentication, helping me understand how
-              complete web applications work.
+              My backend development internship introduced me
+              to REST APIs, databases, authentication and
+              server-side development. I'm also expanding my
+              knowledge of Linux, networking, cloud technologies,
+              DevOps and AI automation.
             </p>
             <a className="text-link" href="/resume.pdf" download>
               Download my resume <ArrowUpRight size={16} />
             </a>
           </Reveal>
-          <Reveal className="about-profile">
-            <div className="about-image-wrap">
-              <img src="/profile-professional.png" alt="Usman Elahi" loading="lazy" />
+          <Reveal className="profile-panel">
+            <div className="profile-frame">
+              <img
+                src="/profile-professional.png"
+                alt="Usman Elahi"
+                onError={event => {
+                  event.currentTarget.style.display = 'none'
+                }}
+              />
+              <span className="profile-initial">U<span>.</span></span>
             </div>
-            <div className="about-profile-caption">
+            <div className="profile-caption">
               <span>BASED IN PAKISTAN</span>
               <strong>Building. Learning. Improving.</strong>
             </div>
-            <div className="about-outline">U.</div>
           </Reveal>
         </div>
       </div>
     </section>
   )
 }
-
-function Skills() {
+function Skills({ skills = [] }) {
   return (
     <section className="content-section skills-section" id="skills">
       <div className="section-container">
@@ -111,7 +121,7 @@ function Skills() {
   )
 }
 
-function Projects() {
+function Projects({ projects = [] }) {
   return (
     <section className="content-section projects-section" id="projects">
       <div className="section-container">
@@ -141,7 +151,7 @@ function Projects() {
               <div className="project-info">
                 <div className="project-heading-row">
                   <h3>{project.title}</h3>
-                  <span>↗</span>
+                  <ArrowUpRight size={20} />
                 </div>
                 <p>{project.description}</p>
                 <div className="skill-tags">
@@ -178,11 +188,27 @@ function Experience() {
         />
         <div className="timeline">
           <Reveal className="timeline-item">
-            <div className="timeline-date">SEP 2026 — NOV 2026</div>
+            <div className="timeline-date">NOV 26 2026 â€” PRESENT</div>
+            <div className="timeline-content">
+              <span className="timeline-type">PROFESSIONAL EXPERIENCE</span>
+              <h3>B2B SaaS Full Stack Developer</h3>
+              <h4>Big Brains Â· Remote</h4>
+              <p>
+                Started working on a B2B SaaS product, currently focusing
+                on research, understanding business requirements and
+                planning the application workflow.
+              </p>
+              <div className="skill-tags">
+                {['Full Stack Development', 'B2B SaaS', 'Product Research', 'Application Planning'].map(tag => <span key={tag}>{tag}</span>)}
+              </div>
+            </div>
+          </Reveal>
+          <Reveal className="timeline-item">
+            <div className="timeline-date">SEP 2026 â€” NOV 2026</div>
             <div className="timeline-content">
               <span className="timeline-type">PROFESSIONAL EXPERIENCE</span>
               <h3>Backend Developer Intern</h3>
-              <h4>Appverse Technologies · Remote</h4>
+              <h4>Appverse Technologies Â· Remote</h4>
               <p>
                 Completed a six-week internship working with Node.js,
                 Express.js, MongoDB, MySQL and JWT authentication.
@@ -209,11 +235,11 @@ function Experience() {
             </div>
           </Reveal>
           <Reveal className="timeline-item">
-            <div className="timeline-date">2022 — 2024</div>
+            <div className="timeline-date">2022 â€” 2024</div>
             <div className="timeline-content">
               <span className="timeline-type">EDUCATION</span>
               <h3>FSc Pre-Medical</h3>
-              <h4>Completed · A+ Grade</h4>
+              <h4>Completed Â· A+ Grade</h4>
               <p>Completed intermediate education before beginning my Computer Science journey.</p>
             </div>
           </Reveal>
@@ -223,7 +249,7 @@ function Experience() {
   )
 }
 
-function Services() {
+function Services({ services = [] }) {
   return (
     <section className="content-section services-section" id="services">
       <div className="section-container">
@@ -261,15 +287,15 @@ function Contact() {
             Have an opportunity, collaboration or project idea?
             Let's connect and discuss how we can bring it to life.
           </p>
-          <a className="primary-button contact-button" href="https://mail.google.com/mail/?view=cm&fs=1&to=usmanaisolutions1234@gmail.com&su=Portfolio%20Inquiry" target="_blank" rel="noreferrer">
+          <a className="button button-primary contact-button" href="https://mail.google.com/mail/?view=cm&fs=1&to=usmanaisolutions1234@gmail.com&su=Portfolio%20Inquiry" target="_blank" rel="noreferrer">
             Start a conversation <ArrowUpRight size={18} />
           </a>
           <a className="contact-email" href="mailto:usmanaisolutions1234@gmail.com">
             usmanaisolutions1234@gmail.com
           </a>
           <div className="contact-socials">
-            <a href="https://github.com/CodeWithUsmanOfficial25" target="_blank" rel="noreferrer"><span className="social-text-icon">GH</span> GitHub</a>
-            <a href="https://www.linkedin.com/in/ch-usman-elahi-63a66a372/" target="_blank" rel="noreferrer"><span className="social-text-icon">in</span> LinkedIn</a>
+            <a href="https://github.com/CodeWithUsmanOfficial25" target="_blank" rel="noreferrer"><svg className="social-mark" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 .8a11.2 11.2 0 0 0-3.54 21.83c.56.1.76-.24.76-.54v-2.1c-3.1.68-3.76-1.32-3.76-1.32-.51-1.3-1.24-1.65-1.24-1.65-1.02-.7.08-.69.08-.69 1.13.08 1.72 1.16 1.72 1.16 1 1.72 2.62 1.22 3.26.93.1-.72.39-1.22.71-1.5-2.48-.28-5.09-1.24-5.09-5.53 0-1.22.44-2.22 1.16-3-.12-.28-.5-1.42.11-2.96 0 0 .95-.3 3.08 1.15a10.7 10.7 0 0 1 5.6 0c2.13-1.45 3.08-1.15 3.08-1.15.61 1.54.23 2.68.11 2.96.72.78 1.16 1.78 1.16 3 0 4.3-2.62 5.24-5.11 5.52.4.35.76 1.03.76 2.08v3.1c0 .3.2.65.77.54A11.2 11.2 0 0 0 12 .8Z"/></svg> GitHub</a>
+            <a href="https://www.linkedin.com/in/ch-usman-elahi-63a66a372/" target="_blank" rel="noreferrer"><svg className="social-mark" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M5.2 3.2a2.2 2.2 0 1 1 0 4.4 2.2 2.2 0 0 1 0-4.4ZM3.3 9h3.8v12H3.3V9Zm6.2 0h3.6v1.64h.05A3.95 3.95 0 0 1 16.7 8.7c3.9 0 4.6 2.57 4.6 5.9V21h-3.8v-5.68c0-1.36-.02-3.1-1.9-3.1-1.9 0-2.2 1.48-2.2 3V21H9.5V9Z"/></svg> LinkedIn</a>
             <a href="mailto:usmanaisolutions1234@gmail.com"><Mail size={17} /> Email</a>
           </div>
         </Reveal>
@@ -282,28 +308,35 @@ function Footer() {
   return (
     <footer className="site-footer">
       <a href="#home" className="footer-brand">USMAN<span>.</span></a>
-      <p>Designed & built with purpose. © {new Date().getFullYear()} Usman Elahi</p>
-      <a href="#home" className="back-top">BACK TO TOP ↑</a>
+      <p>Designed & built with purpose. Â© {new Date().getFullYear()} Usman Elahi</p>
+      <a href="#home" className="back-top">BACK TO TOP ?</a>
     </footer>
   )
 }
 
 export default function App() {
+  const { skills, projects, services } = usePortfolioData()
+
   return (
     <>
       <Navbar />
+      <Cursor />
       <main>
         <Hero />
         <About />
-        <Skills />
-        <Projects />
+        <Skills skills={skills} />
+        <Projects projects={projects} />
         <Experience />
-        <Services />
+        <Services services={services} />
         <Contact />
       </main>
       <Footer />
     </>
   )
 }
+
+
+
+
 
 
